@@ -1,0 +1,16 @@
+[
+  {
+    "id": "9eec1244-62d2-484d-a46a-3a4351967a24",
+    "email": "user@example.com",
+    "password": "$2b$12$.80wXCDC73RUqNguifsXD.3ouEFooMXBGTYatpUY1M1YI/F43vANK",
+    "full_name": "fon alice",
+    "role": "customer",
+    "phone": "237673726391",
+    "company": "keystech",
+    "is_active": true,
+    "created_at": "2025-08-04T21:27:13.307811",
+    "last_login": "2025-08-04T21:27:47.626221",
+    "failed_login_attempts": 0,
+    "account_locked_until": null
+  }
+]
